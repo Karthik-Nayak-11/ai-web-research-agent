@@ -1,0 +1,7 @@
+requests
+trafilatura
+pydantic
+langchain
+langchain-openai
+python-dotenv
+streamlit
